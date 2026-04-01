@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "email": {
+      "command": "node",
+      "args": ["-m", "mcp_server_gmail"],
+      "env": {
+        "GOOGLE_APPLICATION_CREDENTIALS": "credentials.json"
+      }
+    },
+    "linkedin": {
+      "command": "python",
+      "args": ["mcp_servers/linkedin-mcp/server.py"],
+      "env": {
+        "LINKEDIN_ACCESS_TOKEN": "YOUR_TOKEN_HERE"
+      }
+    },
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "D:\\Quarter_4\\hackathone-0-FTE\\silver_tier"]
+    }
+  }
+}

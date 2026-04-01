@@ -1,0 +1,26 @@
+{
+  "name": "email-mcp-server",
+  "version": "1.0.0",
+  "description": "Email MCP Server for FTE Silver Tier - Send emails via Gmail API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "mcp",
+    "email",
+    "gmail",
+    "fte"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "googleapis": "^131.0.0",
+    "@google-cloud/local-auth": "^3.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}

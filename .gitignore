@@ -1,0 +1,101 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Credentials & Secrets
+credentials.json
+token.json
+*.key
+*.pem
+.env
+.env.local
+.env.*.local
+
+# Session Files (contain authentication data)
+whatsapp_session/
+linkedin_session/
+Logs/linkedin_session/
+Logs/whatsapp_session/
+*.session
+*.session-journal
+
+# MCP Server Secrets
+mcp_servers/*/.env
+mcp_servers/*/credentials.json
+mcp_servers/*/token.json
+mcp_servers/*/.env.local
+
+# Logs (may contain sensitive data)
+*.log
+logs/
+Logs/*.log
+Logs/*.json
+Logs/*.png
+Logs/debug_*.png
+
+# Approval & Processing Data (business sensitive)
+Pending_Approval/
+Approved/
+Rejected/
+Done/
+Needs_Action/
+Plans/
+
+# Dashboard & State
+Dashboard.md
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backup files
+*.bak
+Rejected.bak
+
+# Editor
+*.sublime-project
+*.sublime-workspace
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json

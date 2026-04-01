@@ -1,0 +1,37 @@
+{
+  "mcp_server": {
+    "name": "gmail",
+    "enabled": true,
+    "command": "python",
+    "args": ["-m", "mcp_server_gmail"],
+    "env": {
+      "GOOGLE_APPLICATION_CREDENTIALS": "credentials.json"
+    }
+  },
+  "gmail": {
+    "polling_interval_seconds": 60,
+    "max_results_per_check": 10,
+    "labels_to_monitor": [
+      "INBOX",
+      "UNREAD",
+      "IMPORTANT"
+    ],
+    "auto_mark_read": false,
+    "processed_log_path": "Logs/processed_emails.json"
+  },
+  "output": {
+    "needs_action_dir": "Needs_Action",
+    "file_prefix_format": "{timestamp}_email_{subject}",
+    "include_metadata": true,
+    "include_raw_body": true
+  },
+  "authentication": {
+    "credentials_file": "credentials.json",
+    "token_file": "token.json",
+    "scopes": [
+      "https://www.googleapis.com/auth/gmail.readonly",
+      "https://www.googleapis.com/auth/gmail.modify",
+      "https://www.googleapis.com/auth/gmail.send"
+    ]
+  }
+}

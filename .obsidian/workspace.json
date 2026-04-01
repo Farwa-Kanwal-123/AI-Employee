@@ -1,0 +1,225 @@
+{
+  "main": {
+    "id": "7c88a0d25f25b1ba",
+    "type": "split",
+    "children": [
+      {
+        "id": "97beaf733bbf8c72",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7322fabd3685c957",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "README.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "README"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "16661473dab2ae11",
+    "type": "split",
+    "children": [
+      {
+        "id": "470ebbea34192f5a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d380a3e757e784cb",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "f592a9bdfa4a513d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "94a8b3f37a2100a2",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 223.5
+  },
+  "right": {
+    "id": "c874298bc1f89350",
+    "type": "split",
+    "children": [
+      {
+        "id": "74ee6e8871ff8d4c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bf65acd295ea0a6c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Welcome.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Welcome"
+            }
+          },
+          {
+            "id": "69fc45192e5b1c7c",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Welcome.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Welcome"
+            }
+          },
+          {
+            "id": "93920937f3121a2c",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "31cfe5ab814d4436",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "eb90fbb708201963",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Welcome.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Welcome"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "7322fabd3685c957",
+  "lastOpenFiles": [
+    "GITHUB_PUSH_GUIDE.md",
+    "Logs/whatsapp_session/Default/07436bdf-36cf-4ca5-959e-37f9bb1e6e29.tmp",
+    "Logs/whatsapp_session/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/001826.ldb",
+    "Logs/whatsapp_session/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/001825.log",
+    "Logs/whatsapp_session/Default/Network/a7640343-f504-4217-a4a6-b8fa9f8dd1cf.tmp",
+    "Logs/whatsapp_session/Default/ed390a7b-c64d-4b39-af26-c53145f777bb.tmp",
+    "Logs/whatsapp_session/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/001824.ldb",
+    "Logs/whatsapp_session/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/001823.ldb",
+    "Logs/whatsapp_session/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/001822.ldb",
+    "Logs/whatsapp_session/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/001821.ldb",
+    "Logs/whatsapp_session/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/001820.ldb",
+    "Needs_Action/20260401_175052_email_Fwd Urgent meeting.md",
+    "Needs_Action/WHATSAPP_+92 345 2729216_20260401_174932.md",
+    "Needs_Action/WHATSAPP_+92 345 2729216_20260401_174358.md",
+    "Needs_Action/20260401_174252_email_Urgent meeting.md",
+    "Plans/PLAN_20260401_172914_email_Ready to download Farwa kanwal.md",
+    "Approved/2026-04/APPROVAL_20260327_134707_email_Fwd Urgent meeting.md",
+    "Approved/APPROVAL_20260327_134707_email_Fwd Urgent meeting.md",
+    "Needs_Action/WHATSAPP_+92 345 2729216_20260401_173129.md",
+    "Needs_Action/20260401_172914_email_Ready to download Farwa kanwal.md",
+    "Needs_Action/WHATSAPP_Q4 Friday Evening_20260401_171820.md",
+    "Needs_Action/WHATSAPP_GIAIC All Slots Discussion_20260401_171814.md",
+    "Needs_Action/WHATSAPP_GIAIC STUDY GROUP_20260401_171809.md",
+    "Done/WHATSAPP_GIAIC STUDY GROUP_20260401_143314.md",
+    "Pending_Approval/APPROVAL_WHATSAPP_WHATSAPP_GIAIC STUDY GROUP_20260401_1433.md",
+    "Plans/PLAN_WHATSAPP_GIAIC STUDY GROUP_20260401_143314.md",
+    "Done/WHATSAPP_GIAIC All Slots Discussion_20260401_143327.md",
+    "Plans/PLAN_WHATSAPP_GIAIC All Slots Discussion_20260401_143327.md",
+    "Done/WHATSAPP_GIAIC All Slots Discussion_20260401_143323.md",
+    "Pending_Approval/APPROVAL_WHATSAPP_WHATSAPP_GIAIC All Slots Discussion_2026.md",
+    "Plans/PLAN_WHATSAPP_GIAIC All Slots Discussion_20260401_143323.md",
+    "Done/WHATSAPP_+92 345 2729216_20260401_145332.md",
+    "Pending_Approval/APPROVAL_WHATSAPP_WHATSAPP_92 345 2729216_20260401_145332.md",
+    "Plans/PLAN_WHATSAPP_+92 345 2729216_20260401_145332.md",
+    "Done/20260401_143029_email_Microsoft account password change.md",
+    "Done/20260401_143025_email_New device registration for Remember me.md"
+  ]
+}

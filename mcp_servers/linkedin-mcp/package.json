@@ -1,0 +1,19 @@
+{
+  "name": "linkedin-mcp-server",
+  "version": "1.0.0",
+  "description": "LinkedIn MCP Server for FTE Silver Tier - Auto-post to LinkedIn",
+  "main": "server.py",
+  "scripts": {
+    "start": "python server.py",
+    "dev": "python server.py"
+  },
+  "keywords": [
+    "mcp",
+    "linkedin",
+    "social-media",
+    "fte"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {}
+}
